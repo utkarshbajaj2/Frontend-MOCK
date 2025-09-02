@@ -1,0 +1,80 @@
+#productImg {
+    max-height: 200px;
+    width: auto;
+    object-fit: contain;
+}
+/* Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+.container {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Category Titles */
+.category-title {
+  font-weight: 600;
+  font-size: 28px;
+  color: #2c3e50;
+  border-bottom: 3px solid #0d6efd;
+  padding-bottom: 6px;
+  max-width: max-content;
+}
+
+/* Product Card */
+.product-card {
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(13, 110, 253, 0.3);
+}
+
+.product-img {
+  border-top-left-radius: 14px;
+  border-top-right-radius: 14px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: 600;
+  font-size: 18px;
+  color: #1a1a1a;
+}
+
+.description {
+  font-size: 14px;
+  color: #666;
+  min-height: 40px;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 20px;
+  color: #0d6efd;
+}
+
+/* Quantity input */
+.quantity-group input {
+  max-width: 80px;
+  border-radius: 0 6px 6px 0;
+}
+
+/* Checkout bar */
+.checkout-section {
+  font-weight: 600;
+  font-size: 16px;
+  color: #222;
+  border-top: 1px solid #ddd;
+}
+
+.checkout-section button {
+  font-weight: 600;
+  font-size: 16px;
+  padding: 10px 25px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(13, 110, 253, 0.5);
+}

@@ -1,0 +1,40 @@
+/* payment.component.css */
+
+.container {
+  margin-top: 50px;
+}
+
+#card-element {
+  padding: 10px;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  background-color: white;
+  box-sizing: border-box;
+}
+
+#card-element.StripeElement--focus {
+  border-color: #80bdff;
+  outline: 0;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+#card-element.StripeElement--invalid {
+  border-color: #dc3545;
+}
+
+.text-danger {
+  font-size: 0.9rem;
+}
+
+.btn-primary {
+  width: 100%;
+}
+
+h1.display-5 {
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  font-weight: 500;
+}
